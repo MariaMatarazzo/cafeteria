@@ -1,6 +1,11 @@
 .cards-section {
     padding: 1.5rem;
   }
+    .texto-btn{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+  }
   
   .cards-title {
     font-size: 2.25rem; 
